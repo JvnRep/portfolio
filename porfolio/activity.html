@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Photo, video and creative projects by Joven Hernandez.">
+  <title>Activity | Personal Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">Portfolio<span>.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a class="active" href="activity.html">Activity</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="contact.html">Let's talk ↗</a>
+  </header>
+
+  <main class="gallery-page">
+    <section class="page-intro section gallery-intro">
+      <p class="eyebrow">PHOTOS · VIDEOS · PROJECTS</p>
+      <h1>My recent<br><span>activity.</span></h1>
+      <p class="intro">A collection of class projects, and videos.</p>
+    </section>
+
+    <section class="section gallery-section" aria-label="Activity gallery">
+      <div class="gallery-filters" role="group" aria-label="Filter gallery by term">
+        <button class="gallery-filter active" type="button" data-filter="all" aria-pressed="true">All</button>
+        <button class="gallery-filter" type="button" data-filter="premid" aria-pressed="false">Premid</button>
+        <button class="gallery-filter" type="button" data-filter="midterm" aria-pressed="false">Midterm</button>
+        <button class="gallery-filter" type="button" data-filter="prefinal" aria-pressed="false">Prefinal</button>
+        <button class="gallery-filter" type="button" data-filter="finals" aria-pressed="false">Finals</button>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card" data-category="premid">
+          <div class="gallery-media gallery-media-photo">
+            <img src="asset/activity/pre1.png" alt="Draw Model">
+            <span class="gallery-label">Model Sheet</span>
+            <button class="media-open" type="button" aria-label="View model sheet full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>Model Sheet</span><h2>.</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="midterm">
+          <div class="gallery-media gallery-media-photo">
+            <img src="asset/activity/mid1.png" alt="Activity">
+            <span class="gallery-label">Module Activity</span>
+            <button class="media-open" type="button" aria-label="View midterm activity full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>MIDTERM</span><h2>1st part</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="midterm">
+          <div class="gallery-media gallery-media-photo">
+            <img src="asset/activity/mid2.png" alt="Activity">
+            <span class="gallery-label">Module Activity</span>
+            <button class="media-open" type="button" aria-label="View midterm activity full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>MIDTERM</span><h2>2nd part</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="prefinal">
+          <div class="gallery-media gallery-placeholder placeholder-one">
+            <img src="asset/activity/prefi1.png" alt="Activity">
+            <span class="gallery-label">Module 3</span>
+            <button class="media-open" type="button" aria-label="View prefinal activity full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>PREFINAL</span><h2>project</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="prefinal">
+          <div class="gallery-media gallery-placeholder placeholder-one">
+            <video controls preload="metadata" playsinline aria-label="Bouncing ball animation">
+              <source src="asset/activity/prefi2.webm" type="video/webm">
+            </video>
+            <span class="gallery-label">Bouncing Ball</span>
+            <button class="media-open" type="button" aria-label="View bouncing ball animation full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>PREFINAL</span><h2>project</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="finals">
+          <div class="gallery-media gallery-placeholder placeholder-two">
+            <video controls preload="metadata" playsinline aria-label="Walking animation">
+              <source src="asset/activity/fin1.mp4" type="video/mp4">
+            </video>
+            <span class="gallery-label">Walking Animation</span>
+            <button class="media-open" type="button" aria-label="View walking animation full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>FINALS · Animation</span><h2>animate</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="finals">
+          <div class="gallery-media gallery-placeholder placeholder-two">
+            <video controls preload="metadata" playsinline aria-label="Running animation">
+              <source src="asset/activity/fin2.mp4" type="video/mp4">
+            </video>
+            <span class="gallery-label">Running Animation</span>
+            <button class="media-open" type="button" aria-label="View running animation full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>FINALS · Animation</span><h2>animate</h2></div>
+        </article>
+
+        <article class="gallery-card" data-category="finals">
+          <div class="gallery-media gallery-placeholder placeholder-two">
+            <video controls preload="metadata" playsinline aria-label="Jumping animation">
+              <source src="asset/activity/fin3.mp4" type="video/mp4">
+            </video>
+            <span class="gallery-label">Jumping Animation</span>
+            <button class="media-open" type="button" aria-label="View jumping animation full size">↗</button>
+          </div>
+          <div class="gallery-caption"><span>FINALS · Animation</span><h2>animate</h2></div>
+        </article>
+
+        <!-- To add a video, duplicate a gallery-card and replace its media block with:
+        <div class="gallery-media"><video controls preload="metadata" playsinline>
+          <source src="asset/activity/project-video.mp4" type="video/mp4">
+          Your browser does not support video.
+        </video></div>
+        To add a photo, use <div class="gallery-media"><img src="asset/activity/photo.jpg" alt="Describe the photo"></div>.
+        Set data-category to premid, midterm, prefinal, or finals. -->
+      </div>
+    </section>
+  </main>
+
+  <dialog class="media-viewer" aria-label="Full size media viewer">
+    <button class="media-viewer-close" type="button" aria-label="Close viewer">×</button>
+    <div class="media-viewer-content"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <a class="logo" href="index.html">Portfolio<span>.</span></a>
+    <p>Made with care. © 2026 JOVEN</p>
+    <a href="contact.html">Contact ↗</a>
+  </footer>
+  <script>
+    const galleryFilters = document.querySelectorAll('.gallery-filter');
+    const galleryCards = document.querySelectorAll('.gallery-card');
+    const mediaViewer = document.querySelector('.media-viewer');
+    const mediaViewerContent = document.querySelector('.media-viewer-content');
+
+    document.querySelectorAll('.media-open').forEach((button) => {
+      button.addEventListener('click', () => {
+        const media = button.closest('.gallery-media').querySelector('img, video');
+        const enlargedMedia = media.cloneNode(true);
+        enlargedMedia.removeAttribute('style');
+        if (enlargedMedia.tagName === 'VIDEO') {
+          enlargedMedia.controls = true;
+          enlargedMedia.autoplay = false;
+          enlargedMedia.removeAttribute('width');
+          enlargedMedia.removeAttribute('height');
+        }
+        mediaViewerContent.replaceChildren(enlargedMedia);
+        mediaViewer.showModal();
+      });
+    });
+
+    document.querySelector('.media-viewer-close').addEventListener('click', () => mediaViewer.close());
+    mediaViewer.addEventListener('click', (event) => {
+      if (event.target === mediaViewer) mediaViewer.close();
+    });
+    mediaViewer.addEventListener('close', () => mediaViewerContent.replaceChildren());
+
+    galleryFilters.forEach((filter) => {
+      filter.addEventListener('click', () => {
+        const category = filter.dataset.filter;
+        galleryFilters.forEach((button) => {
+          const selected = button === filter;
+          button.classList.toggle('active', selected);
+          button.setAttribute('aria-pressed', selected);
+        });
+        galleryCards.forEach((card) => {
+          card.hidden = category !== 'all' && card.dataset.category !== category;
+        });
+      });
+    });
+  </script>
+</body>
+</html>
